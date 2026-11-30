@@ -1,0 +1,185 @@
+html, body{
+	background-color: #2f3136;
+	color:#000000;
+}
+#particles-js {
+	height: 100vh; 
+	width: 100%;
+    position: fixed;
+    z-index: -1;
+}
+.principalBox{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	background-color: #ffffff47;
+	border: 1px solid #7289da;
+	margin:1px;
+}
+.box{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	background-color: #ffffff66;
+	border: 1px solid #00c0d4;
+	margin:1px;
+}
+.resultado{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	background-color: #ffffff47;
+	border: 1px solid #f04747;
+	margin:1px;
+}
+.container {
+	 height: auto;
+	 width: 98%;
+	 position: absolute;
+	 z-index: 99;
+}
+
+.contenidor-articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.targeta-article {
+    background-color: #a1dcedcb;
+    border: 6px solid #000000;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow-wrap: anywhere;
+}
+
+.targeta-article h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.article-id {
+    color: #000000;
+    font-size: 14px;
+}
+
+.article-cos {
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+#titol {
+	color: wheat;
+}
+
+.links {
+	color: wheat;
+}
+
+.paginacio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.paginacio a {
+    text-decoration: none;
+    padding: 10px 16px;
+    background-color: #333;
+    color: white;
+    border-radius: 6px;
+}
+
+.paginacio a:hover {
+    background-color: #555;
+}
+
+.btnLogin {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btnLogin:hover {
+    background-color: #02174f;
+}
+
+header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px 20px;
+}
+
+.containerLogin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+
+    background-color: #42454b;
+    border: 2px solid #7289da;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.containerLogin input {
+    padding: 10px;
+    border: 1px solid #7289da;
+    border-radius: 6px;
+    background-color: #2f3136;
+    color: white;
+    outline: none;
+}
+
+.containerLogin input:focus {
+    border-color: #00c0d4;
+}
+
+.containerLogin label {
+    color: white;
+}
+
+.containerLogin h1 {
+    color: white;
+}
+
+.containerLogin p {
+    color: white;
+}
+
+.containerLogin a {
+    color: #7289da;
+}
+
+/* Barra d'usuari del llistat (Login/Registre, o nom + Tancar sessió) */
+.usuariLogat {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+button.btnLogin {
+    border: none;
+    cursor: pointer;
+}
